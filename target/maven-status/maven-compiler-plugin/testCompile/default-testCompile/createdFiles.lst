@@ -1,0 +1,3 @@
+com/exemplo/compra/usecase/CalcularCompraUseCaseTest.class
+com/exemplo/compra/domain/model/CompraTest.class
+com/exemplo/compra/adapter/controller/CompraControllerTest.class

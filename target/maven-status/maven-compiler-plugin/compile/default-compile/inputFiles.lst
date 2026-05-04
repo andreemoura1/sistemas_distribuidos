@@ -1,0 +1,6 @@
+/home/ubuntu/clean_arch_refactoring/src/main/java/com/exemplo/compra/usecase/CalcularCompraUseCase.java
+/home/ubuntu/clean_arch_refactoring/src/main/java/com/exemplo/compra/adapter/controller/CompraController.java
+/home/ubuntu/clean_arch_refactoring/src/main/java/com/exemplo/compra/Main.java
+/home/ubuntu/clean_arch_refactoring/src/main/java/com/exemplo/compra/domain/repository/ConfiguracaoRepository.java
+/home/ubuntu/clean_arch_refactoring/src/main/java/com/exemplo/compra/adapter/repository/InMemoryConfiguracaoRepository.java
+/home/ubuntu/clean_arch_refactoring/src/main/java/com/exemplo/compra/domain/model/Compra.java

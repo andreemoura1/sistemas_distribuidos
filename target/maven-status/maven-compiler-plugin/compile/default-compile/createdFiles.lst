@@ -1,0 +1,6 @@
+com/exemplo/compra/adapter/controller/CompraController.class
+com/exemplo/compra/domain/repository/ConfiguracaoRepository.class
+com/exemplo/compra/Main.class
+com/exemplo/compra/adapter/repository/InMemoryConfiguracaoRepository.class
+com/exemplo/compra/usecase/CalcularCompraUseCase.class
+com/exemplo/compra/domain/model/Compra.class

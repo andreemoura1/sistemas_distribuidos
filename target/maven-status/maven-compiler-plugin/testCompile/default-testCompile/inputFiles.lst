@@ -1,0 +1,3 @@
+/home/ubuntu/clean_arch_refactoring/src/test/java/com/exemplo/compra/adapter/controller/CompraControllerTest.java
+/home/ubuntu/clean_arch_refactoring/src/test/java/com/exemplo/compra/usecase/CalcularCompraUseCaseTest.java
+/home/ubuntu/clean_arch_refactoring/src/test/java/com/exemplo/compra/domain/model/CompraTest.java
